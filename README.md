@@ -1,1 +1,1 @@
-## End to End  Machine Learning Projrct
+## End to End  Machine Learning Project
